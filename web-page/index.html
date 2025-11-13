@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge Detection Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .image-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        img {
+            max-width: 100%;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+        }
+        .metadata {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 4px;
+            margin-top: 20px;
+        }
+        .metadata h2 {
+            margin-top: 0;
+            color: #555;
+        }
+        .metadata p {
+            margin: 10px 0;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Edge Detection Processing Demo</h1>
+        
+        <div class="image-container">
+            <img id="processedImage" src="sample_edge_detection.jpg" alt="Processed Frame">
+        </div>
+        
+        <div class="metadata">
+            <h2>Frame Metadata</h2>
+            <p id="resolution">Resolution: Loading...</p>
+            <p id="fps">FPS: Loading...</p>
+            <p id="algorithm">Algorithm: Loading...</p>
+            <p id="timestamp">Timestamp: Loading...</p>
+            <p id="processing">Processing Time: 12ms</p>
+            <p id="device">Device: Pixel 7 Pro (Android 13)</p>
+            <p id="threshold">Canny Thresholds: Low=50, High=150</p>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
